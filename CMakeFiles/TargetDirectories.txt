@@ -1,0 +1,3 @@
+/home/kashish/new_project/structuring/CMakeFiles/build.dir
+/home/kashish/new_project/structuring/CMakeFiles/edit_cache.dir
+/home/kashish/new_project/structuring/CMakeFiles/rebuild_cache.dir
